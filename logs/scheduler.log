@@ -1,0 +1,17 @@
+[Time 0] === Scheduler Started: Round Robin ===
+[Time 0] Time Quantum: 2
+[Time 0] Task 1 arrived
+[Time 0] Running Task 1 (Priority: 2, Remaining: 5)
+[Time 2] Task 3 arrived
+[Time 2] Running Task 1 (Priority: 2, Remaining: 3)
+[Time 4] Task 5 arrived
+[Time 4] Running Task 3 (Priority: 3, Remaining: 8)
+[Time 6] Running Task 1 (Priority: 2, Remaining: 1)
+[Time 7] Task 1 completed
+[Time 7] Running Task 5 (Priority: 2, Remaining: 4)
+[Time 9] Running Task 3 (Priority: 3, Remaining: 6)
+[Time 11] Running Task 5 (Priority: 2, Remaining: 2)
+[Time 13] Task 5 completed
+[Time 13] Running Task 3 (Priority: 3, Remaining: 4)
+[Time 15] Running Task 3 (Priority: 3, Remaining: 2)
+[Time 17] Task 3 completed

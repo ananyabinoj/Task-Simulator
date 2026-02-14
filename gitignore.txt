@@ -1,0 +1,14 @@
+# Executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Build folders
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# OS files
+.DS_Store
+Thumbs.db
